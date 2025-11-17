@@ -1,0 +1,351 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "UIA HUB plss vô dis https://discord.gg/xMPTGsaKz",
+         Animation = "script tổng hợp update 1.1.0"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=79339539219852",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+local Tab1o = MakeTab({Name = "steal a brainrot"})
+local Tab2o = MakeTab({Name = "plant vs brainrot"})
+local Tab3o = MakeTab({Name = "99 đêm"})
+local Tab4o = MakeTab({Name = "blox fruits"})
+local Tab5o = MakeTab({Name = "fish is"})
+local Tab6o = MakeTab({Name = "script tất cả game"})
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "miranda hub",
+    Callback = function()
+loadstring(game:HttpGet("https://pastefy.app/JJVhs3rK/raw"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "dupe brainrot",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/MeowOnTopHub/MeowScript/refs/heads/main/NewUpdate"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "vn hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/replit8173/VietnamHub/refs/heads/main/VietnamseHub.lua", true))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "chill hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/tienkhanh1/spicy/main/Chilli.lua"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = " RIFA HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/alexscriptsgg/RifaHub/refs/heads/main/Best-sab-script"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "ajjan hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/onliengamerop/Steal-a-brainrot/refs/heads/main/Protected_3771863424757750.lua.txt"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "phong bạt",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Crypoth/StealABrainRotSpawner/refs/heads/main/XwareSpawner"))()  
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "UCT HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/UCT-hub/main/refs/heads/main/stealabrainrot"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "INVISIBLE HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://pastefy.app/o9mKKAda/raw"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "ZENIKAZE HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ZenithExility/ZenikazeHub/refs/heads/main/ZenikazeV3.1"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "speed hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "chiyohub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kaisenlmao/loader/refs/heads/main/chiyo.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "Rifton hub",
+    Callback = function()
+loadstring(game:HttpGet("https://rifton.top/loader.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "Space Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ago106/SpaceHub/refs/heads/main/loader.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "AEONIC HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mazino45/main/refs/heads/main/MainScript.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "UB HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://gitlab.com/r_soft/main/-/raw/main/LoadUB.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "Kasumi Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kasumichwan/scripts/refs/heads/main/kasumi-hub.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "NOLAG HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/NoLag-id/No-Lag-HUB/refs/heads/main/Loader/Main.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "Blessed Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mynamewendel-ctrl/Blessed-Hub-X-/refs/heads/main/Plants-Vs-Brainrots.lua"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "tolQIs hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/tolqis/TolqisHub/main/Tolqis.lua"))()
+  end
+  })
+  AddButton(Tab2o, {
+     Name = "blue x hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
+  end
+  })
+  AddButton(Tab3o, {
+     Name = "void wave",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/VapeVoidware/VW-Add/main/nightsintheforest.lua", true))()
+  end
+  })
+  AddButton(Tab3o, {
+     Name = "bất tử",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ProBaconHub/DATABASE/refs/heads/main/99%20Nights%20in%20the%20Forest/Infinite%20Health.lua"))()
+  end
+  })
+  AddButton(Tab3o, {
+     Name = "speed hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+  end
+  })
+  AddButton(Tab3o, {
+     Name = "lunor hub",
+    Callback = function()
+loadstring(game:HttpGet("https://lunor.dev/loader"))()
+  end
+  })
+  AddButton(Tab3o, {
+     Name = "farm kim cương",
+    Callback = function()
+ loadstring(game:HttpGet('https://raw.githubusercontent.com/caomod2077/Script/refs/heads/main/FNDayFarm.lua'))()    
+  end
+  })
+  AddButton(Tab3o, {
+     Name = "99 đêm script tên 99 đêm",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/H4xScripts/Loader/refs/heads/main/loader2.lua", true))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "killersync",
+    Callback = function()
+loadstring(game:HttpGet("https://pastefy.app/RcYq40mR/raw"))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "omg hub",
+    Callback = function()
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/479e9f38148118df2d14fc0795ece576.lua"))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "banana hub free",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kimprobloxdz/Banana-Free/refs/heads/main/Protected_5609200582002947.lua.txt"))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "W-Azure",
+    Callback = function()
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/85e904ae1ff30824c1aa007fc7324f8f.lua"))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "gavity hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "zee hub",
+    Callback = function()
+loadstring(game:HttpGet("https://link.trwxz.com/LS-Zee-Hub-VIP"))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "xeter hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TlDinhKhoi/Xeter/refs/heads/main/Main.lua"))()
+  end
+  })
+  AddButton(Tab6o, {
+     Name = "fly",
+    Callback = function()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/GhostPlayer352/Test4/main/Vehicle%20Fly%20Gui'))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "speed hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "ugly",
+    Callback = function()
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/53325754de16c11fbf8bf78101c1c881.lua"))()
+  end
+  })
+  AddButton(Tab3o, {
+     Name = "Moondiety Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/m00ndiety/99-nights-in-the-forest/refs/heads/main/Main"))()    
+  end
+  })
+  AddButton(Tab3o, {
+     Name = "ToastyXD Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/nouralddin-abdullah/99-night/refs/heads/main/main-en.lua"))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "TDT hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ThinhNek343/tdthub/refs/heads/main/maintdt.lua"))() 
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "cokka hub",
+    Callback = function()
+loadstring(game:HttpGet"https://raw.githubusercontent.com/UserDevEthical/Loadstring/main/CokkaHub.lua")()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "hiru hub tìm trái",
+    Callback = function()
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Settings = {
+    JoinTeam = true,
+    Team = "Marines"-- Pirates or Marines
+}
+getgenv().AutoRandomFruit = false
+getgenv().AutoStoreFruit = true
+getgenv().EspDevilFruit = true
+getgenv().BoostFps = false
+loadstring(game:HttpGet("https://raw.githubusercontent.com/KiddoHiru/BloxFruits/main/FindDF.lua"))()
+  end
+  })
+  AddButton(Tab4o, {
+     Name = "Lemon Hub ",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/trieu1082/Lemon-hub/refs/heads/main/Lemon-hub-cute.lua"))()
+  end
+  AddButton(Tab4o, {
+     Name = "Radius Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/fda9babd071d6b536a745774b6bc681c.lua"))()
+  end
+  AddButton(Tab5o, {
+     Name = "nemesis hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/x2zu/loader/main/freeloader.lua", true))()
+  end
+  AddButton(Tab5o, {
+     Name = "speed hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+  end
+  AddButton(Tab5o, {
+     Name = "thanhub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/thantzy/thanhub/refs/heads/main/thanv1"))()
+  end
+  AddButton(Tab5o, {
+     Name = "poop hub",
+    Callback = function()
+ loadstring(game:HttpGet("https://raw.githubusercontent.com/sylolua/PoopHub/refs/heads/main/Loader",true))()    
+  end
+  AddButton(Tab5o, {
+     Name = "Vikai Hub",
+    Callback = function()
+ loadstring(game:HttpGet("https://raw.githubusercontent.com/vinxonez/ViKai-HUB/refs/heads/main/loader"))()
+  end
+  AddButton(Tab5o, {
+     Name = "Sanz Hub",
+    Callback = function()
+ loadstring(game:HttpGet('https://raw.githubusercontent.com/DyyITT/SansMobaHub/refs/heads/main/Fishit-Free'))()
+  end
+  AddButton(Tab5o, {
+     Name = "Chloe X Hub",
+    Callback = function()
+ loadstring(game:HttpGet("https://raw.githubusercontent.com/MajestySkie/Chloe-X/main/Main/ChloeX"))()
+  end
+  AddButton(Tab4o, {
+     Name = "quantum hub",
+    Callback = function()
+ loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+  end
